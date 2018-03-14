@@ -155,7 +155,7 @@ For this Lab Assignment we created an ionic application which have below feature
 **Home page statistical report**
 ![](https://github.com/CS5551-team8-2-LabAssignments/Lab-assignment-4/blob/master/Documentation/yslow%20home%20page%20statsistics.png)
 
-****G. Application Deployment****
+## ****G. Application Deployment****
 
 1.The application is deployed and tested on both Web application and Android application
 
