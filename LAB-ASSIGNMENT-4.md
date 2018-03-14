@@ -100,7 +100,7 @@ For this Lab Assignment we created an ionic application which have below feature
 
 ![](https://github.com/CS5551-team8-2-LabAssignments/Lab-assignment-4/blob/master/Documentation/clarifai%20plugin.png)
 
-![](https://github.com/CS5551-team8-2-LabAssignments/Lab-assignment-4/blob/master/Documentation/clarifai%20plugin.png)
+![](https://github.com/CS5551-team8-2-LabAssignments/Lab-assignment-4/blob/master/Documentation/Clarifai%20plugin%20(2).png)
 
 **2.Camera Plugin is used in this assignment which we are going to use in our project**
 
