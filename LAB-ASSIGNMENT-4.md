@@ -8,7 +8,7 @@
 
 Jyoshi Harish Chandra: Webservice 1(Clarifai API),Karma and Jasmine Test Cases and UI(50%),
 
-Sai Nagarjuna Kolla: Webservice(Uclassify API),Login and register pages,YSlow.
+Sai Nagarjuna Kolla: Webservice(Uclassify API),Login and register pages,YSlow.(50%)
 
 **Plugins used :**
 1.Clarifai plugin
