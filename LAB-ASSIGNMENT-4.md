@@ -1,6 +1,6 @@
 **Name: Jyoshi Harish Chandra,Class ID- 09,Team 8-2**
 
-**Technical partner Details: **
+**Technical partner Details:**
 
 **Name: Sai Nagarjuna Kolla,Class ID- 12,Team 8-2**
 
@@ -17,7 +17,7 @@ Sai Nagarjuna Kolla: Webservice(Uclassify API),Login and register pages,YSlow.
 
 For this Lab Assignment we created an ionic application which have below features.
 
-**** A. Login/Registration using Firebase Authentication.****
+## ****A. Login/Registration using Firebase Authentication.****
 
 1.Created an ionic application with blank template.
 2.Created a login and register page with email and password as the inputs.
