@@ -35,7 +35,7 @@ For this Lab Assignment we created an ionic application which have below feature
 ![](https://github.com/CS5551-team8-2-LabAssignments/Lab-assignment-4/blob/master/Documentation/firebase%20authentication.png)
 
 
-****B. Web service 1 using Clarifai API ****
+## ****B. Web service 1 using Clarifai API****
 
 1.This web service is used to visualize the images requested to API.
 2.User can uplaod a image using the camera in the mobile.
@@ -68,10 +68,12 @@ For this Lab Assignment we created an ionic application which have below feature
 ![](https://github.com/CS5551-team8-2-LabAssignments/Lab-assignment-4/blob/master/Documentation/visual%20recognition.jpeg)
 
 
-****C.Web service 2 using Uclasssify API****
+## ****C.Web service 2 using Uclasssify API****
 
 1.This web service is used to get the sentiment analysis.
+
 2.User enters the text in the text field and clicks on the analyze button.
+
 3.Once the request is made, the API returns the postive and negative percentage of the text entered.
 
 **Code snippet of Uclassify API**
@@ -84,7 +86,7 @@ For this Lab Assignment we created an ionic application which have below feature
 ![](https://github.com/CS5551-team8-2-LabAssignments/Lab-assignment-4/blob/master/Documentation/sentimental%20analysis%202.jpeg)
 ![](https://github.com/CS5551-team8-2-LabAssignments/Lab-assignment-4/blob/master/Documentation/sentimental%20analysis%201.jpeg)
 
-****D.Plugins Used:****
+## ****D.Plugins Used:****
 
 **1.Clarifai plugin is installed via npm using **npm install clarifai** command**
 
@@ -100,16 +102,23 @@ For this Lab Assignment we created an ionic application which have below feature
 
 ![](https://github.com/CS5551-team8-2-LabAssignments/Lab-assignment-4/blob/master/Documentation/firebase%20authentication.png)
 
-****E.Karma and Jasmine Unit test cases****
+## ****E.Karma and Jasmine Unit test cases****
 
-1.We have written 3 unit test cases for the login page using karma and jasmine frameword
-2.Navigate to the Ionic project and go to the node_modules folder
-3.Install the karma and jasmine modules 
-4.Now create karma.conf JS file using 
-5.Add the files of source and test cases into the karma config file
-6.Now create three test cases in angular js file
-7.We have created test cases for username and password to check if the username is empty, password is empty and both username , password is empty
-8.Test cases are executed through the karma.conf.js file and results are executed in the console
+1.We have written 3 unit test cases for the login page using karma and jasmine framework.
+
+2.Navigate to the Ionic project and go to the node_modules folder.
+
+3.Install the karma and jasmine modules.
+ 
+4.Now create karma.conf JS file using.
+ 
+5.Add the files of source and test cases into the karma config file.
+
+6.Now create three test cases in angular js file.
+
+7.We have created test cases for username and password to check if the username is empty, password is empty and both username , password is empty.
+
+8.Test cases are executed through the karma.conf.js file and results are executed in the console.
 
 **karma.config page**
 ![](https://github.com/CS5551-team8-2-LabAssignments/Lab-assignment-4/blob/master/Documentation/karma%20cofig.png)
@@ -120,9 +129,10 @@ For this Lab Assignment we created an ionic application which have below feature
 **Execution of test cases**
 ![](https://github.com/CS5551-team8-2-LabAssignments/Lab-assignment-4/blob/master/Documentation/karma%20init.png)
 
-****F.Performance Testing using YSlow****
+## ****F.Performance Testing using YSlow****
 
-1.Installed the yslow extension for chrome browser and started the application
+1.Installed the YSlow extension for chrome browser and started the application.
+
 2.We can see the results, grades and statistics of the application from the Yslow.
 
 **Graded C in Login page**
