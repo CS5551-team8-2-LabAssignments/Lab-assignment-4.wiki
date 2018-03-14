@@ -42,9 +42,13 @@ For this Lab Assignment we created an ionic application which have below feature
 ## ****B. Web service 1 using Clarifai API****
 
 1.This web service is used to visualize the images requested to API.
+
 2.User can uplaod a image using the camera in the mobile.
+
 3.Once image is uploaded, we can see the image on the home screen
+
 4.We can get the prediction of the image by requesting the base64 format of the image to the Clarifai Rest API
+
 5.Once the request has made, the API returns top 10 results in the form of JSON
 
 **Code snipppet of Clarifai API**
