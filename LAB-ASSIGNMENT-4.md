@@ -20,9 +20,13 @@ For this Lab Assignment we created an ionic application which have below feature
 ## ****A. Login/Registration using Firebase Authentication.****
 
 1.Created an ionic application with blank template.
+
 2.Created a login and register page with email and password as the inputs.
+
 3.Created a project in the Firebase and authenticate with the login and register page created in ionic.
+
 4.User can register with the email and password that will be stored in the firebase cloud.
+
 5.After registering, the user can login with the email and password created and navigate to the Home Screen
 
 **Login page**
